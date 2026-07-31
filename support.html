@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Country Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+            color: #1d1d1f;
+        }
+        .subtitle {
+            color: #86868b;
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 1.3em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #1d1d1f;
+        }
+        p, li {
+            color: #515154;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .faq-item {
+            background: #f5f5f7;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        .faq-item h3 {
+            color: #1d1d1f;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        .faq-item p {
+            margin: 0;
+        }
+        .contact-box {
+            background: linear-gradient(135deg, #007aff, #00c6ff);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        .contact-box h2 {
+            color: white;
+            margin-top: 0;
+        }
+        .contact-box p {
+            color: rgba(255,255,255,0.9);
+        }
+        .contact-box a {
+            display: inline-block;
+            background: white;
+            color: #007aff;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        .contact-box a:hover {
+            background: #f0f0f0;
+        }
+        a {
+            color: #007aff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e5e5;
+            color: #86868b;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Support</h1>
+        <p class="subtitle">Country Tracker for iOS</p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <h3>Why does the app need "Always" location permission?</h3>
+            <p>To automatically track countries while you travel, the app needs to monitor your location in the background. This allows it to record when you enter a new country, even when the app isn't open. You can always change this to "While Using" in iOS Settings, but automatic tracking will be limited.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Does the app drain my battery?</h3>
+            <p>Country Tracker uses iOS's efficient "significant location changes" feature, which only triggers when you travel significant distances (like crossing country borders). This has minimal impact on battery life.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Is my data private?</h3>
+            <p>Yes! All your travel data is stored locally on your device. We don't have servers, don't collect your data, and don't share anything with third parties. Your travel history is yours alone.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How do I delete my data?</h3>
+            <p>You can delete your travel history from the Settings tab in the app. To remove all data completely, simply uninstall the app from your device.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can I manually add trips?</h3>
+            <p>Yes! Tap the + button on the Analytics tab to add past trips manually. You can select any country and date range.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Why isn't a country showing up?</h3>
+            <p>Make sure location permissions are set to "Always" and background tracking is enabled in Settings. The app records countries when it detects a significant location change, which may take a few hours after crossing a border.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>What is the "Home Country" setting?</h3>
+            <p>Setting your home country helps distinguish between domestic and international travel in your statistics. Days in your home country won't be counted as "days abroad."</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can I export my data?</h3>
+            <p>Yes. Settings → Export Data (CSV) shares your complete travel history as a CSV file — every recorded day with country, coordinates and whether it was added manually.</p>
+        </div>
+
+        <div class="contact-box">
+            <h2>Need More Help?</h2>
+            <p>We're here to help with any questions or issues.</p>
+            <a href="mailto:kozlovskyaid@icloud.com">Contact Support</a>
+        </div>
+
+        <h2>App Information</h2>
+        <ul>
+            <li><strong>Version:</strong> 1.0</li>
+            <li><strong>Requires:</strong> iOS 18.5 or later</li>
+        </ul>
+
+        <div class="footer">
+            <p><a href="index.html">Home</a> | <a href="privacy.html">Privacy Policy</a></p>
+        </div>
+    </div>
+</body>
+</html>
